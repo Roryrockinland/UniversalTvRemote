@@ -76,7 +76,7 @@ Created with passion by **Arfebta Rory Prayana** (**RORYROCKINLAND**).
 Feel free to open an issue or pull request if you want to add new TV models, custom macros, or UI widgets!
 
 - 📸 Instagram: [@roryrockinland](https://www.instagram.com/roryrockinland/)
-- 📧 Contact: roryrockinland@gmail.com
+- 📧 Contact: roryjnr181@gmail.com
 
 ---
 <p align="center">
