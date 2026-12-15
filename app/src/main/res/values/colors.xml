@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_obsidian">#030207</color>
+    <color name="surface_dark">#090711</color>
+    <color name="surface_elevated">#100C1C</color>
+    <color name="border_purple">#231A3E</color>
+    <color name="accent_purple">#7C3AED</color>
+    <color name="neon_purple">#C084FC</color>
+    <color name="accent_red">#EF4444</color>
+    <color name="status_green">#10B981</color>
+    <color name="text_white">#FFFFFF</color>
+    <color name="text_muted">#8C80B0</color>
+</resources>
