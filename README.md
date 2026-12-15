@@ -71,7 +71,7 @@ UniversalTvRemote/
 ```
 ## 🤝 Support & Contribution
 
-Created with passion by **Arfebta Rory Prayana** (**RORYROCKINLAND**).
+Created with passion by **Rory Prayana** (**RORYROCKINLAND**).
 
 Feel free to open an issue or pull request if you want to add new TV models, custom macros, or UI widgets!
 
